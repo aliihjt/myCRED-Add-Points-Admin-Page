@@ -2,6 +2,8 @@
 
 This WordPress plugin adds a custom admin page under the **Tools** menu, allowing administrators to add myCRED points to selected users.
 
+<a href="https://www.buymeacoffee.com/4liihjt"><img src="https://cdn.buymeacoffee.com/buttons/v2/default-yellow.png" alt="Buy me a coffee" height="45"></a>
+
 ## Features
 - Add points to multiple users at once.
 - Secure with capability checks and nonce verification.
